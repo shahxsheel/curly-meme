@@ -1,3 +1,3 @@
 Shrek Loves You!!!
 
-![shrek][./assets/shrek.png]
+![shrek](./assets/shrek.png)
